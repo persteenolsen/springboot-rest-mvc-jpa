@@ -2,6 +2,7 @@ A Java Spring Boot REST MVC Application
 
 This Java Spring Boot REST MVC Web application was made by the following technology: 
 
+- Migration from Java 8 to Java 11
 - Visual Studio Code with the Microsoft Java Extension Pack
 - Microsoft Azure App Service with a Free App Service Plan for web hosting
 - MS SQL Database

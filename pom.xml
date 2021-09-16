@@ -21,17 +21,20 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-		<java.version>1.8</java.version>
+		<java.version>11</java.version>
 	</properties>
 
 	<dependencies>
 
 
+
+	 <!-- https://mvnrepository.com/artifact/com.microsoft.sqlserver/mssql-jdbc -->
 	 <!--For using JDBC datasource and for examble connect to a MS SQL server - CRUD if wanted-->
-     <dependency>
-     <groupId>com.microsoft.sqlserver</groupId>
-         <artifactId>mssql-jdbc</artifactId>
-      </dependency>
+    <dependency>
+        <groupId>com.microsoft.sqlserver</groupId>
+        <artifactId>mssql-jdbc</artifactId>
+        <version>9.4.0.jre11</version>
+    </dependency>
 	  
 		<!--NOTE: The exlusion of com.zaxxer - HikariCP is for using Tomcat JDBC instead.
 	 -It seems that there is an issue with Hikari and MS SQL jdbc on Azure (low memory)-->
@@ -81,11 +84,13 @@
 			
 		</dependency>
 		
-		<dependency>
-			<groupId>commons-validator</groupId>
-			<artifactId>commons-validator</artifactId>
-			<version>1.5.1</version>
-		</dependency>
+		<!-- https://mvnrepository.com/artifact/commons-validator/commons-validator -->
+		<!--PS: Needed to be updated to this version while migrated from Java 8 to Java 11-->
+       <dependency>
+         <groupId>commons-validator</groupId>
+          <artifactId>commons-validator</artifactId>
+          <version>1.7</version>
+       </dependency>
 		
 		
 		<dependency>
